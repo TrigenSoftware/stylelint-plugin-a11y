@@ -55,7 +55,7 @@
     "@trigen/eslint-config": "^8.0.2",
     "@trigen/scripts": "^8.0.0",
     "clean-publish": "^5.2.2",
-    "commitizen": "^4.2.5",
+    "commitizen": "^5.0.0",
     "del-cli": "^7.0.0",
     "eslint": "^9.30.1",
     "nano-staged": "^1.0.0",
