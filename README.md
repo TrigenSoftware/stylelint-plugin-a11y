@@ -3,7 +3,6 @@
 [![ESM-only package][package]][package-url]
 [![NPM version][npm]][npm-url]
 [![Node version][node]][node-url]
-[![Dependencies status][deps]][deps-url]
 [![Build status][build]][build-url]
 
 [package]: https://img.shields.io/badge/package-ESM--only-ffe536.svg
@@ -14,9 +13,6 @@
 
 [node]: https://img.shields.io/node/v/stylelint-plugin-a11y.svg
 [node-url]: https://nodejs.org
-
-[deps]: https://img.shields.io/librariesio/release/npm/stylelint-plugin-a11y
-[deps-url]: https://libraries.io/npm/stylelint-plugin-a11y
 
 [build]: https://img.shields.io/github/actions/workflow/status/TrigenSoftware/stylelint-plugin-a11y/tests.yml?branch=master
 [build-url]: https://github.com/TrigenSoftware/stylelint-plugin-a11y/actions
